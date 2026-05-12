@@ -1,0 +1,23 @@
+// ─── Firestore Security Rules ───────────────────────────────────────────────
+// Paste these into Firebase Console → Firestore → Rules
+//
+// Logic:
+//  - A driver can only write to their own vehicle document (uid must match)
+//  - Anyone (including unauthenticated passengers) can read vehicle locations
+//  - This keeps the passenger app simple — no login required to view the map
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /vehicles/{driverUid} {
+
+      // Passengers: read any active vehicle — no login needed
+      allow read: if true;
+
+      // Drivers: only write to their own document
+      allow write: if request.auth != null
+                   && request.auth.uid == driverUid;
+    }
+  }
+}

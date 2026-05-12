@@ -1,0 +1,102 @@
+[
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/drawable_ic_launcher_background.xml.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.nganya.driver.app-merged_res-38:/layout_activity_login.xml.flat",
+        "source": "com.nganya.driver.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/drawable_ic_bus.xml.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/drawable/ic_bus.xml"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/layout_activity_set_name.xml.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/layout/activity_set_name.xml"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/layout_activity_login.xml.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/drawable_dot_green.xml.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/drawable/dot_green.xml"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/layout_activity_dashboard.xml.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/drawable_dot_gray.xml.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/drawable/dot_gray.xml"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-merged_res-38:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "/home/tee/.gradle/daemon/8.4/com.nganya.driver.app-main-40:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    }
+]
