@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Location permissions -->
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-    <!-- Keeps GPS running even when screen is off -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
     <uses-permission android:name="android.permission.INTERNET" />
@@ -18,7 +16,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.NganyaDriver">
 
-        <!-- Splash / login screen -->
         <activity
             android:name=".ui.LoginActivity"
             android:exported="true">
@@ -28,16 +25,14 @@
             </intent-filter>
         </activity>
 
-        <!-- Main tracking dashboard -->
         <activity
             android:name=".ui.DashboardActivity"
             android:exported="false" />
 
-        <!--
-            THE CORE: foreground service that pushes GPS to Firestore
-            every 10 seconds even when the app is in the background.
-            foregroundServiceType="location" is required on Android 10+
-        -->
+        <activity
+            android:name=".ui.SetNameActivity"
+            android:exported="false" />
+
         <service
             android:name=".service.LocationService"
             android:exported="false"

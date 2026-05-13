@@ -10,24 +10,34 @@ import com.nganya.driver.databinding.ActivitySetNameBinding
 import com.nganya.driver.repository.VehicleRepository
 import kotlinx.coroutines.launch
 
-/**
- * One-time screen for new drivers.
- *
- * The driver types their nganya's street name — "Nganya wa Kanairo",
- * "Double M", "Kiambu Bomba", whatever passengers know them by.
- *
- * This name is saved to Firestore and is the only public identity
- * shown to passengers. It can be changed later from the Dashboard.
- */
 class SetNameActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivitySetNameBinding
     private val repo = VehicleRepository()
+    private var isEditing = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivitySetNameBinding.inflate(layoutInflater)
         setContentView(binding.root)
+
+        // Check if we're editing an existing name or setting for the first time
+        isEditing = intent.getBooleanExtra("is_editing", false)
+
+        if (isEditing) {
+            // Pre-fill the current name so driver can see what they're changing
+            lifecycleScope.launch {
+                val currentName = repo.getSavedName()
+                runOnUiThread {
+                    if (!currentName.isNullOrBlank()) {
+                        binding.etNganyaName.setText(currentName)
+                        binding.etNganyaName.setSelection(currentName.length)
+                    }
+                }
+            }
+            binding.btnSaveName.text = "Update Name"
+            supportActionBar?.setDisplayHomeAsUpEnabled(true)
+        }
 
         binding.btnSaveName.setOnClickListener { saveName() }
     }
@@ -47,13 +57,38 @@ class SetNameActivity : AppCompatActivity() {
             runCatching {
                 repo.registerVehicle(name)
             }.onSuccess {
-                startActivity(Intent(this@SetNameActivity, DashboardActivity::class.java))
+                runOnUiThread {
+                    Toast.makeText(
+                        this@SetNameActivity,
+                        "Name saved: $name",
+                        Toast.LENGTH_SHORT
+                    ).show()
+                }
+                if (isEditing) {
+                    // Go back to dashboard, don't create a new stack
+                    val intent = Intent(this@SetNameActivity, DashboardActivity::class.java)
+                    intent.flags = Intent.FLAG_ACTIVITY_CLEAR_TOP
+                    startActivity(intent)
+                } else {
+                    startActivity(Intent(this@SetNameActivity, DashboardActivity::class.java))
+                }
                 finish()
             }.onFailure { e ->
-                binding.progressBar.visibility = View.GONE
-                binding.btnSaveName.isEnabled = true
-                Toast.makeText(this@SetNameActivity, "Error: ${e.message}", Toast.LENGTH_LONG).show()
+                runOnUiThread {
+                    binding.progressBar.visibility = View.GONE
+                    binding.btnSaveName.isEnabled = true
+                    Toast.makeText(
+                        this@SetNameActivity,
+                        "Error saving name: ${e.message}",
+                        Toast.LENGTH_LONG
+                    ).show()
+                }
             }
         }
+    }
+
+    override fun onSupportNavigateUp(): Boolean {
+        onBackPressedDispatcher.onBackPressed()
+        return true
     }
 }

@@ -67,7 +67,9 @@ class DashboardActivity : AppCompatActivity() {
         }
 
         binding.btnChangeName.setOnClickListener {
-            startActivity(Intent(this, SetNameActivity::class.java))
+            val intent = Intent(this, SetNameActivity::class.java)
+            intent.putExtra("is_editing", true)
+            startActivity(intent)
         }
 
         binding.btnLogout.setOnClickListener {
